@@ -1,0 +1,75 @@
+.Signup-container {
+  max-width: 400px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  background: #09005c; /* dark background same vibe */
+  color: #ddd;         /* light text */
+}
+
+.Signup-container h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: #f5f5f5;
+}
+
+.Signup-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.Signup-container input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #eee;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.Signup-container input:focus {
+  background:  #09005c;
+  border: 1px solid #00c896; /* highlight border */
+}
+
+.Signup-container button {
+  padding: 12px;
+  background: #4500c6;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Signup-container button:hover {
+  background:  #4500c6;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .Signup-container {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+
+  .Signup-container h2 {
+    font-size: 22px;
+  }
+
+  .Signup-container input,
+  .Signup-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

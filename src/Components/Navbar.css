@@ -1,0 +1,84 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    color: #ddd;
+    border-bottom: 2px solid #3c3c3c;
+}
+
+.navbar .logo {
+    width: max(12vw, 120px);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar li {
+    cursor: pointer;
+}
+
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.navbar select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.navbar option {
+    background-color: #09005c;
+    color: white;
+}
+
+.navbar button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 15px;
+    color: #393939;
+    background: white;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar button img {
+    width: 13px;
+}
+
+@media (max-width:900px){
+    .navbar{
+        padding: 20px 8%;
+    }
+    .navbar .button{
+        padding: 8px 18px;
+        font-size: 14px;
+        gap: 8px;
+    }
+}
+@media (max-width:768px){
+    .navbar{
+        padding: 20px 5%;
+    }
+    .navbar ul{
+        display: none;
+    }
+    .navbar button img{
+        width: 12px;
+    }
+    
+}
